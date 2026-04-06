@@ -335,6 +335,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 8736233064315506280, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
       propertyPath: m_Name
       value: Rock_small_1
@@ -357,6 +369,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2120053509}
     m_Modifications:
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 1115346038830892, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
       propertyPath: m_Name
       value: White_Rabbit
@@ -459,6 +483,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 8736233064315506280, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
       propertyPath: m_Name
       value: Rock_small_1
@@ -542,6 +578,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Rock_small (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 6513006353665560929, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.8676682
@@ -595,6 +643,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2120053509}
     m_Modifications:
+    - target: {fileID: -4897493099912462174, guid: 71351bd38c981a04aa7f02f5dae8a513, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: -4897493099912462174, guid: 71351bd38c981a04aa7f02f5dae8a513, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4897493099912462174, guid: 71351bd38c981a04aa7f02f5dae8a513, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 1115346038830892, guid: 71351bd38c981a04aa7f02f5dae8a513, type: 3}
       propertyPath: m_Name
       value: Small_White_Rabbit
@@ -733,6 +793,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -896,6 +957,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 8736233064315506280, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
       propertyPath: m_Name
       value: Rock_small_1 (4)
@@ -1016,6 +1089,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 530963063}
     m_Modifications:
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 1115346038830892, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
       propertyPath: m_Name
       value: White_Rabbit
@@ -1082,6 +1167,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Rock_small (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 6513006353665560929, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.341461
@@ -1135,6 +1232,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2120053509}
     m_Modifications:
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 1115346038830892, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
       propertyPath: m_Name
       value: White_Rabbit (1)
@@ -1202,6 +1311,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 530963063}
     m_Modifications:
+    - target: {fileID: -4897493099912462174, guid: 71351bd38c981a04aa7f02f5dae8a513, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: -4897493099912462174, guid: 71351bd38c981a04aa7f02f5dae8a513, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1115346038830892, guid: 71351bd38c981a04aa7f02f5dae8a513, type: 3}
       propertyPath: m_Name
       value: Small_White_Rabbit (1)
@@ -1505,6 +1622,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 8736233064315506280, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
       propertyPath: m_Name
       value: Rock_small_1 (1)
@@ -1791,6 +1920,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2120053509}
     m_Modifications:
+    - target: {fileID: -4897493099912462174, guid: 71351bd38c981a04aa7f02f5dae8a513, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: -4897493099912462174, guid: 71351bd38c981a04aa7f02f5dae8a513, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4897493099912462174, guid: 71351bd38c981a04aa7f02f5dae8a513, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 1115346038830892, guid: 71351bd38c981a04aa7f02f5dae8a513, type: 3}
       propertyPath: m_Name
       value: Small_White_Rabbit (1)
@@ -1877,14 +2018,14 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 705507993}
   m_Enabled: 1
-  serializedVersion: 11
+  serializedVersion: 13
   m_Type: 1
   m_Color: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
   m_Intensity: 1
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
-  m_CookieSize: 10
+  m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 2
     m_Resolution: -1
@@ -1929,7 +2070,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -1996,6 +2137,18 @@ PrefabInstance:
     - target: {fileID: 3198282326117907250, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
       objectReference: {fileID: 0}
     - target: {fileID: 8736233064315506280, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
       propertyPath: m_Name
@@ -2151,6 +2304,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7393847299848405329, guid: 76ca9846e495a3a42a47f16f51d18fb0, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 7393847299848405329, guid: 76ca9846e495a3a42a47f16f51d18fb0, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7393847299848405329, guid: 76ca9846e495a3a42a47f16f51d18fb0, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2213,6 +2378,18 @@ PrefabInstance:
     - target: {fileID: 3198282326117907250, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
       objectReference: {fileID: 0}
     - target: {fileID: 8736233064315506280, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
       propertyPath: m_Name
@@ -2415,6 +2592,18 @@ PrefabInstance:
     - target: {fileID: 936880061513194939, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_Name
       value: Rock_small (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
       objectReference: {fileID: 0}
     - target: {fileID: 6513006353665560929, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2648,6 +2837,18 @@ PrefabInstance:
     - target: {fileID: 936880061513194939, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_Name
       value: Rock_small (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
       objectReference: {fileID: 0}
     - target: {fileID: 6513006353665560929, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2886,6 +3087,7 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -2985,6 +3187,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -3006,9 +3210,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!33 &1053709225
 MeshFilter:
@@ -3026,6 +3232,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 530963063}
     m_Modifications:
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1115346038830892, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
       propertyPath: m_Name
       value: White_Rabbit (3)
@@ -3088,6 +3302,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 530963063}
     m_Modifications:
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 1115346038830892, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
       propertyPath: m_Name
       value: White_Rabbit (2)
@@ -3216,6 +3442,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1542325504}
     m_Modifications:
+    - target: {fileID: -2768890022873426380, guid: fb24df3494aa71744879dafcedcc0b86, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: -2768890022873426380, guid: fb24df3494aa71744879dafcedcc0b86, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -2768890022873426380, guid: fb24df3494aa71744879dafcedcc0b86, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 1235048213169736, guid: fb24df3494aa71744879dafcedcc0b86, type: 3}
       propertyPath: m_Name
       value: Deciduous_tree2
@@ -3403,6 +3641,18 @@ MonoBehaviour:
   inventoryPanel: {fileID: 1941597695}
   isOpen: 0
   isFull: 0
+  ToggleInventoryAction:
+    m_UseReference: 1
+    m_Action:
+      m_Name: Toggle Inventory
+      m_Type: 0
+      m_ExpectedControlType: 
+      m_Id: 29c44a37-8116-4cec-99f7-ed549e876044
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Reference: {fileID: 2379031134639316101, guid: 289c1b55c9541489481df5cc06664110, type: 3}
 --- !u!4 &1305706030
 Transform:
   m_ObjectHideFlags: 0
@@ -3426,6 +3676,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2120053509}
     m_Modifications:
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 1115346038830892, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
       propertyPath: m_Name
       value: White_Rabbit (3)
@@ -3492,6 +3754,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Rock_small (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 6513006353665560929, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.36686707
@@ -3545,6 +3819,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 530963063}
     m_Modifications:
+    - target: {fileID: -4897493099912462174, guid: 71351bd38c981a04aa7f02f5dae8a513, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: -4897493099912462174, guid: 71351bd38c981a04aa7f02f5dae8a513, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1115346038830892, guid: 71351bd38c981a04aa7f02f5dae8a513, type: 3}
       propertyPath: m_Name
       value: Small_White_Rabbit
@@ -3619,6 +3901,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1542325504}
     m_Modifications:
+    - target: {fileID: -230780878730807599, guid: 5219ccfa3b129f645bfb105ac244e8f5, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: -230780878730807599, guid: 5219ccfa3b129f645bfb105ac244e8f5, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -230780878730807599, guid: 5219ccfa3b129f645bfb105ac244e8f5, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 1951202686989992, guid: 5219ccfa3b129f645bfb105ac244e8f5, type: 3}
       propertyPath: m_Name
       value: Birch_tree2 (1)
@@ -3681,6 +3975,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1542325504}
     m_Modifications:
+    - target: {fileID: -230780878730807599, guid: 5219ccfa3b129f645bfb105ac244e8f5, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: -230780878730807599, guid: 5219ccfa3b129f645bfb105ac244e8f5, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -230780878730807599, guid: 5219ccfa3b129f645bfb105ac244e8f5, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 1951202686989992, guid: 5219ccfa3b129f645bfb105ac244e8f5, type: 3}
       propertyPath: m_Name
       value: Birch_tree2
@@ -3832,6 +4138,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Rock_small
       objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 6513006353665560929, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 16.75705
@@ -3934,6 +4252,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1186701625866322373, guid: 1499c673ad068e74e90b288302fa8b6b, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 1186701625866322373, guid: 1499c673ad068e74e90b288302fa8b6b, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1186701625866322373, guid: 1499c673ad068e74e90b288302fa8b6b, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3992,6 +4322,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 8736233064315506280, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
       propertyPath: m_Name
       value: Rock_small_1 (1)
@@ -4014,6 +4356,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 530963063}
     m_Modifications:
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 1115346038830892, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
       propertyPath: m_Name
       value: White_Rabbit (1)
@@ -4178,6 +4532,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 8736233064315506280, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
       propertyPath: m_Name
       value: Rock_small_1 (2)
@@ -4203,6 +4569,18 @@ PrefabInstance:
     - target: {fileID: 936880061513194939, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_Name
       value: Rock_small (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
       objectReference: {fileID: 0}
     - target: {fileID: 6513006353665560929, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4306,6 +4684,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 732773071786055056, guid: dc20bf501e8161b40859eb66568d49f6, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 732773071786055056, guid: dc20bf501e8161b40859eb66568d49f6, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 732773071786055056, guid: dc20bf501e8161b40859eb66568d49f6, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4327,6 +4717,18 @@ PrefabInstance:
     - target: {fileID: 936880061513194939, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_Name
       value: Rock_small (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
       objectReference: {fileID: 0}
     - target: {fileID: 6513006353665560929, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4389,6 +4791,18 @@ PrefabInstance:
     - target: {fileID: 936880061513194939, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_Name
       value: Rock_small
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
       objectReference: {fileID: 0}
     - target: {fileID: 6513006353665560929, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4523,6 +4937,30 @@ MonoBehaviour:
   groundMask:
     serializedVersion: 2
     m_Bits: 96
+  MoveAction:
+    m_UseReference: 1
+    m_Action:
+      m_Name: Move
+      m_Type: 0
+      m_ExpectedControlType: 
+      m_Id: 0385e843-e066-4c20-b67a-f1b3b2c5496d
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Reference: {fileID: -1680190386980627800, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+  JumpAction:
+    m_UseReference: 1
+    m_Action:
+      m_Name: Jump
+      m_Type: 0
+      m_ExpectedControlType: 
+      m_Id: 519fb1b0-8d10-46e5-9ebe-1d099e8efdb5
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Reference: {fileID: -2099379676528639254, guid: 289c1b55c9541489481df5cc06664110, type: 3}
 --- !u!114 &1915133005
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4535,7 +4973,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 088877258dd42a246870e835ac776020, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  mouseSensitivity: 150
+  mouseSensitivity: 10
+  LookAction:
+    m_UseReference: 1
+    m_Action:
+      m_Name: Look
+      m_Type: 0
+      m_ExpectedControlType: 
+      m_Id: c96c3a7c-4c9a-491e-8888-b9e3a36deb54
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Reference: {fileID: -5630151704836100654, guid: 289c1b55c9541489481df5cc06664110, type: 3}
 --- !u!1 &1924979320
 GameObject:
   m_ObjectHideFlags: 0
@@ -4759,6 +5209,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2120053509}
     m_Modifications:
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4897493099912462174, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 1115346038830892, guid: 7186bf3411e630e469b2eb45b515fe4a, type: 3}
       propertyPath: m_Name
       value: White_Rabbit (2)
@@ -4934,9 +5396,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1542325504}
     m_Modifications:
+    - target: {fileID: -755510325086361446, guid: 47356d574ebc3a545bfaef26eb02a2ea, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: -755510325086361446, guid: 47356d574ebc3a545bfaef26eb02a2ea, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -755510325086361446, guid: 47356d574ebc3a545bfaef26eb02a2ea, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 1216688828669844, guid: 47356d574ebc3a545bfaef26eb02a2ea, type: 3}
       propertyPath: m_Name
       value: Birch_tree1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1216688828669844, guid: 47356d574ebc3a545bfaef26eb02a2ea, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4908765312130676, guid: 47356d574ebc3a545bfaef26eb02a2ea, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4999,6 +5477,18 @@ PrefabInstance:
     - target: {fileID: 936880061513194939, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_Name
       value: Rock_small (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
       objectReference: {fileID: 0}
     - target: {fileID: 6513006353665560929, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5130,6 +5620,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3261491554289009986, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
+      objectReference: {fileID: 0}
     - target: {fileID: 8736233064315506280, guid: d19b0d221da8cba4cb40da1acc75d853, type: 3}
       propertyPath: m_Name
       value: Rock_small_1
@@ -5155,6 +5657,22 @@ PrefabInstance:
     - target: {fileID: 936880061513194939, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_Name
       value: Rock_small
+      objectReference: {fileID: 0}
+    - target: {fileID: 936880061513194939, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Reference
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885645713296988351, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
+      propertyPath: attackAction.m_Action.m_Name
+      value: Attack
       objectReference: {fileID: 0}
     - target: {fileID: 6513006353665560929, guid: 9ef0ff33c7d1fa34f95fe47c62d6707c, type: 3}
       propertyPath: m_LocalPosition.x

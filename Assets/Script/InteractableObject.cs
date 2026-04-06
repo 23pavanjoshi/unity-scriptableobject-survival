@@ -1,12 +1,25 @@
-using System;
 using UnityEngine;
-using UnityEngine.UIElements;
+using UnityEngine.InputSystem;
 
 public class InteractableObject : MonoBehaviour
 {
     public bool playerInRange;
     public string ItemName;
  
+    [Header("Input Actions")]
+    public InputActionProperty attackAction;
+    
+    
+    private void OnEnable()
+    {
+        attackAction.action.Enable();
+    }
+
+    private void OnDisable()
+    {
+        attackAction.action.Disable();
+    }
+    
     public string GetItemName()
     {
         return ItemName;
@@ -14,7 +27,7 @@ public class InteractableObject : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Mouse0) && playerInRange && SelectionManager.instance.onTarget && SelectionManager.instance.selectedObject == gameObject)
+        if (attackAction.action.WasPressedThisFrame() && playerInRange && SelectionManager.instance.onTarget && SelectionManager.instance.selectedObject == gameObject)
         {
             if (!InventorySystem.Instance.CheckIfFull())
             {

@@ -1,7 +1,7 @@
 using System;
-using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.InputSystem;
  
 public class InventorySystem : MonoBehaviour
 {
@@ -17,6 +17,19 @@ public class InventorySystem : MonoBehaviour
     public GameObject inventoryPanel;
     public bool isOpen;
     public bool isFull;
+
+    [Header("Input Actions")]
+    public InputActionProperty ToggleInventoryAction;
+
+    private void OnEnable()
+    {
+        ToggleInventoryAction.action.Enable();
+    }
+
+    private void OnDisable()
+    {
+        ToggleInventoryAction.action.Disable();
+    }
  
  
     private void Awake()
@@ -52,21 +65,22 @@ public class InventorySystem : MonoBehaviour
 
     void Update()
     {
- 
-        if (Input.GetKeyDown(KeyCode.I) && !isOpen)
+        if (ToggleInventoryAction.action.WasPressedThisFrame())
         {
- 
-            Debug.Log("i is pressed");
-            inventoryScreenUI.SetActive(true);
-            Cursor.lockState = CursorLockMode.None;
-            isOpen = true;
- 
-        }
-        else if (Input.GetKeyDown(KeyCode.I) && isOpen)
-        {
-            inventoryScreenUI.SetActive(false);
-            Cursor.lockState = CursorLockMode.Locked;
-            isOpen = false;
+            if (!isOpen)
+            {
+                Debug.Log("Inventory opened");
+                inventoryScreenUI.SetActive(true);
+                Cursor.lockState = CursorLockMode.None;
+                isOpen = true;
+            }
+            else
+            {
+                Debug.Log("Inventory closed");
+                inventoryScreenUI.SetActive(false);
+                Cursor.lockState = CursorLockMode.Locked;
+                isOpen = false;
+            }
         }
     }
 
