@@ -1,8 +1,5 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
-using UnityEngine.UI;
  
 public class DragDrop : MonoBehaviour, IBeginDragHandler, IEndDragHandler, IDragHandler
 {
@@ -15,14 +12,33 @@ public class DragDrop : MonoBehaviour, IBeginDragHandler, IEndDragHandler, IDrag
     Vector3 startPosition;
     Transform startParent;
     
+    private bool _isPlaying = false;
+    
     private void Awake()
     {
         rectTransform = GetComponent<RectTransform>();
         canvasGroup = GetComponent<CanvasGroup>();
     }
+    
+    private void OnEnable()
+    {
+        GameManager.Instance.OnStateChanged += currentState;
+    }
+
+    private void OnDisable()
+    {
+        GameManager.Instance.OnStateChanged -= currentState;
+    }
+
+    public void currentState(GameManager.GameState state)
+    {
+        _isPlaying = state == GameManager.GameState.Playing;
+    }
  
     public void OnBeginDrag(PointerEventData eventData)
     {
+        if (!_isPlaying) return;
+        
         Debug.Log("OnBeginDrag");
         canvasGroup.alpha = .6f;
         //So the ray cast will ignore the item itself.

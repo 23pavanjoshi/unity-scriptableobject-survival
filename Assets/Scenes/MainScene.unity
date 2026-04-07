@@ -3639,7 +3639,6 @@ MonoBehaviour:
   itemList: []
   inventoryScreenUI: {fileID: 1284999124}
   inventoryPanel: {fileID: 1941597695}
-  isOpen: 0
   isFull: 0
   ToggleInventoryAction:
     m_UseReference: 1

@@ -19,22 +19,32 @@ public class PlayerMovement : MonoBehaviour
      
     Vector3 velocity;
     bool isGrounded;
+    
+    private bool _isPlaying = false;
 
     private void OnEnable()
     {
         MoveAction.action.Enable();
         JumpAction.action.Enable();
+        GameManager.Instance.OnStateChanged += currentState;
     }
 
     private void OnDisable()
     {
         MoveAction.action.Disable();
         JumpAction.action.Disable();
+        GameManager.Instance.OnStateChanged -= currentState;
     }
-     
-    // Update is called once per frame
-    void Update()
+    
+    public void currentState(GameManager.GameState state)
     {
+        _isPlaying = state == GameManager.GameState.Playing;
+    }
+    
+    void FixedUpdate()
+    {
+        if (!_isPlaying) return;
+        
         //checking if we hit the ground to reset our falling velocity, otherwise we will fall faster the next time
         isGrounded = Physics.CheckSphere(groundCheck.position, groundDistance, groundMask);
  

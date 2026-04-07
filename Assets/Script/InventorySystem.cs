@@ -15,7 +15,7 @@ public class InventorySystem : MonoBehaviour
     
     public GameObject inventoryScreenUI;
     public GameObject inventoryPanel;
-    public bool isOpen;
+    private bool isOpen;
     public bool isFull;
 
     [Header("Input Actions")]
@@ -71,6 +71,7 @@ public class InventorySystem : MonoBehaviour
             {
                 Debug.Log("Inventory opened");
                 inventoryScreenUI.SetActive(true);
+                GameManager.Instance.PauseGame();
                 Cursor.lockState = CursorLockMode.None;
                 isOpen = true;
             }
@@ -79,6 +80,7 @@ public class InventorySystem : MonoBehaviour
                 Debug.Log("Inventory closed");
                 inventoryScreenUI.SetActive(false);
                 Cursor.lockState = CursorLockMode.Locked;
+                GameManager.Instance.ResumeGame();
                 isOpen = false;
             }
         }

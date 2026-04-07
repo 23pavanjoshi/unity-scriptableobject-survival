@@ -10,6 +10,8 @@ public class SelectionManager : MonoBehaviour
     private TextMeshProUGUI interaction_text;
 
     public GameObject selectedObject;
+    
+    private bool _isPlaying = false;
 
     private void Awake()
     {
@@ -21,6 +23,21 @@ public class SelectionManager : MonoBehaviour
         instance = this;
     }
 
+    private void OnEnable()
+    {
+        GameManager.Instance.OnStateChanged += currentState;
+    }
+
+    private void OnDisable()
+    {
+        GameManager.Instance.OnStateChanged -= currentState;
+    }
+
+    public void currentState(GameManager.GameState state)
+    {
+        _isPlaying = state == GameManager.GameState.Playing;
+    }
+
     private void Start()
     {
         interaction_text = interaction_Info_UI.GetComponent<TextMeshProUGUI>();
@@ -28,6 +45,8 @@ public class SelectionManager : MonoBehaviour
  
     void Update()
     {
+        if (!_isPlaying) return;
+        
         Vector2 mousePos = Mouse.current.position.ReadValue();
         Ray ray = Camera.main.ScreenPointToRay(mousePos);
         RaycastHit hit;

@@ -5,7 +5,9 @@ public class InteractableObject : MonoBehaviour
 {
     public bool playerInRange;
     public string ItemName;
- 
+    
+    private bool _isPlaying = false;
+    
     [Header("Input Actions")]
     public InputActionProperty attackAction;
     
@@ -13,11 +15,18 @@ public class InteractableObject : MonoBehaviour
     private void OnEnable()
     {
         attackAction.action.Enable();
+        GameManager.Instance.OnStateChanged += currentState;
     }
 
     private void OnDisable()
     {
         attackAction.action.Disable();
+        GameManager.Instance.OnStateChanged -= currentState;
+    }
+    
+    public void currentState(GameManager.GameState state)
+    {
+        _isPlaying = state == GameManager.GameState.Playing;
     }
     
     public string GetItemName()
@@ -27,7 +36,7 @@ public class InteractableObject : MonoBehaviour
 
     private void Update()
     {
-        if (attackAction.action.WasPressedThisFrame() && playerInRange && SelectionManager.instance.onTarget && SelectionManager.instance.selectedObject == gameObject)
+        if (_isPlaying && attackAction.action.WasPressedThisFrame() && playerInRange && SelectionManager.instance.onTarget && SelectionManager.instance.selectedObject == gameObject)
         {
             if (!InventorySystem.Instance.CheckIfFull())
             {

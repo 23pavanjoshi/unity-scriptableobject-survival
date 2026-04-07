@@ -11,19 +11,28 @@ public class MouseMovement : MonoBehaviour
     [Header("Input Actions")]
     public InputActionProperty LookAction;
 
+    private bool _isPlaying = false;
+    
     private void OnEnable()
     {
         LookAction.action.Enable();
+        GameManager.Instance.OnStateChanged += currentState;
     }
 
     private void OnDisable()
     {
         LookAction.action.Disable();
+        GameManager.Instance.OnStateChanged -= currentState;
+    }
+    
+    public void currentState(GameManager.GameState state)
+    {
+        _isPlaying = state == GameManager.GameState.Playing;
     }
      
     void Update()
     {
-        if (InventorySystem.Instance.isOpen) return;
+        if (!_isPlaying) return;
         
         Vector2 lookInput = LookAction.action.ReadValue<Vector2>();
         float mouseX = lookInput.x * mouseSensitivity * Time.deltaTime;
